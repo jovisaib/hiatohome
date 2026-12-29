@@ -3,223 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HIATO — Immersive Installations & Generative Art</title>
-    <meta name="description" content="Hiato is a creative technology studio based in Dubai, specializing in immersive installations and generative art for brands, venues, and events.">
-    
-    <!-- Fonts -->
+    <title>HIATO: interactive and immersive installations</title>
+    <meta name="description" content="Hiato is a creative technology studio based in Dubai. We make interactive and immersive installations for brands, venues and events.">
+    <link rel="canonical" href="https://hia.to/">
+    <link rel="alternate" hreflang="en" href="https://hia.to/">
+    <link rel="alternate" hreflang="es" href="https://hia.to/es/">
+    <link rel="alternate" hreflang="x-default" href="https://hia.to/">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hia.to/">
+    <meta property="og:title" content="HIATO">
+    <meta property="og:description" content="Installations that answer back.">
+    <meta property="og:image" content="https://hia.to/castello/media/castello-wide.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-    
-    <!-- Three.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="nav">
-        <a href="#" class="nav-logo">HIATO</a>
-        <div class="nav-links">
+    <a class="skip" href="#work">Skip to work</a>
+
+    <header class="nav">
+        <a href="#top" class="logo">HIATO</a>
+        <nav aria-label="Main">
             <a href="#work">Work</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="vibe.html" class="nav-tool">Lab</a>
+            <a href="#services" class="nav-extra">Services</a>
+            <a href="vibe.html">Lab</a>
             <a href="#contact">Contact</a>
-        </div>
-        <button class="nav-toggle" aria-label="Menu">
-            <span></span>
-            <span></span>
-        </button>
-    </nav>
+            <a href="es/" hreflang="es" lang="es" class="lang" aria-label="Español">ES</a>
+        </nav>
+    </header>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="vibe.html" class="nav-tool">Lab</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <canvas id="hero-canvas"></canvas>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1 class="hero-logo">HIATO</h1>
-            <p class="hero-tagline">Immersive installations for brands, venues, and events</p>
-        </div>
-        <div class="scroll-indicator">
-            <span>Scroll</span>
-            <div class="scroll-line"></div>
-        </div>
-    </section>
-
-    <!-- Work Section -->
-    <section class="work" id="work">
-        <div class="container">
-            <h2 class="section-title" data-animate>Selected Concepts</h2>
-            <div class="work-grid">
-                <article class="work-item" data-animate data-project="rimal">
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="RIMAL">
-                        <div class="work-overlay"></div>
-                    </div>
-                    <div class="work-info">
-                        <h3 class="work-title">RIMAL — Exterior</h3>
-                    </div>
-                </article>
-
-                <article class="work-item" data-animate data-project="lumina">
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=800&q=80" alt="LUMINA">
-                        <div class="work-overlay"></div>
-                    </div>
-                    <div class="work-info">
-                        <h3 class="work-title">LUMINA — Interactive</h3>
-                    </div>
-                </article>
-
-                <article class="work-item" data-animate data-project="flux">
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80" alt="FLUX">
-                        <div class="work-overlay"></div>
-                    </div>
-                    <div class="work-info">
-                        <h3 class="work-title">FLUX — Event</h3>
-                    </div>
-                </article>
-
-                <article class="work-item" data-animate data-project="oasis">
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&q=80" alt="OASIS">
-                        <div class="work-overlay"></div>
-                    </div>
-                    <div class="work-info">
-                        <h3 class="work-title">OASIS — Immersive Room</h3>
-                    </div>
-                </article>
-
-                <article class="work-item" data-animate data-project="pulse">
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=800&q=80" alt="PULSE">
-                        <div class="work-overlay"></div>
-                    </div>
-                    <div class="work-info">
-                        <h3 class="work-title">PULSE — Generative</h3>
-                    </div>
-                </article>
-
-                <article class="work-item" data-animate data-project="meridian">
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800&q=80" alt="MERIDIAN">
-                        <div class="work-overlay"></div>
-                    </div>
-                    <div class="work-info">
-                        <h3 class="work-title">MERIDIAN — Mapping</h3>
-                    </div>
-                </article>
+    <main id="top">
+        <section class="hero">
+            <canvas id="mark" aria-hidden="true"></canvas>
+            <div class="hero-text">
+                <h1><span class="sr">HIATO. </span>Installations that answer back.</h1>
+                <p>Interactive and immersive work for brands, venues and events.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="about-content" data-animate>
-                <h2 class="section-title">About</h2>
-                <div class="about-text">
-                    <p class="about-lead">Hiato creates moments of pause—where art, technology, and architecture converge to transform spaces into living, breathing experiences.</p>
-                    <p>Based in Dubai and part of the Allometrik group, we specialize in designing and producing immersive installations that captivate audiences and redefine the relationship between people and their environments. From permanent architectural interventions to ephemeral event activations, we bring monumental digital experiences to unexpected contexts.</p>
+        <section class="castello" id="work" aria-labelledby="castello-title">
+            <a class="castello-clip" href="castello/" tabindex="-1" aria-hidden="true">
+                <video class="work-video" poster="castello/media/castello-wide.jpg" muted loop playsinline preload="none">
+                    <source src="castello/media/castello-wide.mp4" type="video/mp4">
+                </video>
+            </a>
+            <div class="castello-text">
+                <h2 id="castello-title">We turned a real city into a toy.</h2>
+                <p>Castelló de la Plana, more than 11,000 buildings from open data, and one very hungry orange. It runs in your browser.</p>
+                <div class="actions">
+                    <a class="button" href="castello/play/?lang=en">Play it now</a>
+                    <a class="link" href="castello/">How we made it</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <h2 class="section-title" data-animate>Services</h2>
-            <div class="services-grid">
-                <div class="service-item" data-animate>
-                    <span class="service-number">01</span>
-                    <h3 class="service-title">Permanent Installations</h3>
-                    <p class="service-desc">Architectural-scale digital art that becomes part of the built environment.</p>
-                </div>
-                <div class="service-item" data-animate>
-                    <span class="service-number">02</span>
-                    <h3 class="service-title">Event Activations</h3>
-                    <p class="service-desc">Immersive experiences that transform events into unforgettable moments.</p>
-                </div>
-                <div class="service-item" data-animate>
-                    <span class="service-number">03</span>
-                    <h3 class="service-title">Interactive Experiences</h3>
-                    <p class="service-desc">Responsive environments that evolve with human presence and behavior.</p>
-                </div>
-                <div class="service-item" data-animate>
-                    <span class="service-number">04</span>
-                    <h3 class="service-title">Creative Technology Consulting</h3>
-                    <p class="service-desc">Strategic guidance for brands exploring the frontier of digital art.</p>
-                </div>
+        <section class="concepts" aria-labelledby="concepts-title">
+            <div class="concepts-head">
+                <h2 id="concepts-title">Concepts you can touch</h2>
+                <p>Six ideas for real spaces. Each one runs here as a live sketch: move over it.</p>
             </div>
-        </div>
-    </section>
+            <ul class="slats">
+                <li class="slat is-open" data-sketch="rimal">
+                    <button type="button" aria-expanded="true"><canvas aria-hidden="true"></canvas><span class="slat-name">Rimal</span></button>
+                    <p>Outdoor. Dunes of light that shift as people walk by.</p>
+                </li>
+                <li class="slat" data-sketch="lumina">
+                    <button type="button" aria-expanded="false"><canvas aria-hidden="true"></canvas><span class="slat-name">Lumina</span></button>
+                    <p>Interactive. A wall of tubes that wakes up around you.</p>
+                </li>
+                <li class="slat" data-sketch="flux">
+                    <button type="button" aria-expanded="false"><canvas aria-hidden="true"></canvas><span class="slat-name">Flux</span></button>
+                    <p>Events. A current the crowd bends with its own movement.</p>
+                </li>
+                <li class="slat" data-sketch="oasis">
+                    <button type="button" aria-expanded="false"><canvas aria-hidden="true"></canvas><span class="slat-name">Oasis</span></button>
+                    <p>Immersive room. Water that answers every step.</p>
+                </li>
+                <li class="slat" data-sketch="pulse">
+                    <button type="button" aria-expanded="false"><canvas aria-hidden="true"></canvas><span class="slat-name">Pulse</span></button>
+                    <p>Generative. Rings that beat and never repeat.</p>
+                </li>
+                <li class="slat" data-sketch="meridian">
+                    <button type="button" aria-expanded="false"><canvas aria-hidden="true"></canvas><span class="slat-name">Meridian</span></button>
+                    <p>Mapping. A façade redrawn, face by face, with light.</p>
+                </li>
+            </ul>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-info" data-animate>
-                    <h2 class="section-title">Let's Create</h2>
-                    <div class="contact-details">
-                        <a href="mailto:hello@allometrik.com" class="contact-email">hello@allometrik.com</a>
-                        <p class="contact-location">Dubai, UAE</p>
-                    </div>
-                    <div class="contact-social">
-                        <a href="https://instagram.com/hiatolab" target="_blank" rel="noopener">Instagram</a>
-                        <a href="https://www.linkedin.com/company/hiato-creative" target="_blank" rel="noopener">LinkedIn</a>
-                    </div>
-                </div>
-                <form class="contact-form" data-animate>
-                    <div class="form-group">
-                        <input type="text" name="name" placeholder="Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" name="email" placeholder="Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea name="message" placeholder="Tell us about your project" rows="4" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-submit">Send Message</button>
-                </form>
+        <section class="services" id="services" aria-labelledby="services-title">
+            <div class="about">
+                <h2 id="services-title">A hiato is a gap. We fill it with something worth stopping for.</h2>
+                <p>We are a studio based in Dubai, part of the Allometrik group. We design and produce the whole piece: the idea, the software and the experience on site.</p>
             </div>
-        </div>
-    </section>
+            <dl>
+                <div><dt>Permanent installations</dt><dd>Digital art at the scale of the building, made to live there.</dd></div>
+                <div><dt>Event activations</dt><dd>A moment people queue for, film and remember.</dd></div>
+                <div><dt>Interactive experiences</dt><dd>Spaces that respond to presence, movement and touch.</dd></div>
+                <div><dt>Creative technology consulting</dt><dd>What is possible, what it takes and where to start.</dd></div>
+            </dl>
+        </section>
 
-    <!-- Footer -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div>
+                <h2 id="contact-title">Tell us about your space.</h2>
+                <a class="mail" href="mailto:hello@allometrik.com">hello@allometrik.com</a>
+            </div>
+            <form class="contact-form" data-subject="Project for HIATO, from {name}" data-done="Your email app should be open. If it is not, write to hello@allometrik.com.">
+                <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+                <label>What do you have in mind?<textarea name="message" rows="4" required></textarea></label>
+                <button type="submit" class="button">Write the email</button>
+                <p class="form-note" role="status">This opens your email app with the message ready to send.</p>
+            </form>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <span class="footer-logo">HIATO</span>
-                <span class="footer-credit">Part of <a href="https://allometrik.com" target="_blank" rel="noopener">Allometrik</a></span>
-                <span class="footer-copy">© 2026</span>
-            </div>
-        </div>
+        <span>HIATO, part of <a href="https://allometrik.com" target="_blank" rel="noopener">Allometrik</a>. Dubai, UAE.</span>
+        <span class="social">
+            <a href="https://instagram.com/hiatolab" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.linkedin.com/company/hiato-creative" target="_blank" rel="noopener">LinkedIn</a>
+        </span>
     </footer>
 
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" aria-label="Close">&times;</button>
-        <div class="lightbox-content">
-            <div class="lightbox-image">
-                <img src="" alt="">
-            </div>
-        </div>
-    </div>
-
-    <script src="hero-animation.js"></script>
+    <script src="art.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
-

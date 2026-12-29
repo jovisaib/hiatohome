@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castelló, a playable city — HIATO</title>
+    <meta name="description" content="We rebuilt Castelló de la Plana from open data, with more than 11,000 real buildings, and turned it into a game you can play in the browser.">
+    <link rel="canonical" href="https://hia.to/castello/">
+    <link rel="alternate" hreflang="en" href="https://hia.to/castello/">
+    <link rel="alternate" hreflang="es" href="https://hia.to/es/castello/">
+    <link rel="alternate" hreflang="x-default" href="https://hia.to/castello/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hia.to/castello/">
+    <meta property="og:title" content="Castelló, a playable city">
+    <meta property="og:description" content="Roll an orange through a real city until it swallows the cathedral.">
+    <meta property="og:image" content="https://hia.to/castello/media/castello-wide.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="castello.css">
+</head>
+<body>
+    <header class="bar">
+        <a href="../" class="logo">HIATO</a>
+        <nav>
+            <a href="../#work" class="back">All work</a>
+            <a href="../es/castello/" hreflang="es" lang="es" class="back" aria-label="Español">ES</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <video id="clip" poster="media/castello-wide.jpg" autoplay muted loop playsinline aria-label="A giant orange rolls through Castelló, tears up the bell tower and the cathedral and carries them away">
+                <source src="media/castello-wide.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section class="intro">
+            <div>
+                <h1>A real city, turned into a playground.</h1>
+                <p class="lead">Start with a six-centimetre orange in the Plaza Mayor. Roll up whatever is smaller than you. Finish with the cathedral on your back.</p>
+            </div>
+            <div class="go">
+                <a class="play" href="play/?lang=en">Play Castelló</a>
+                <p class="note">Runs in the browser, on desktop and mobile. About 30 MB, so better on Wi-Fi.</p>
+            </div>
+        </section>
+
+        <section class="facts">
+            <h2>Castelló de la Plana, building by building</h2>
+            <div class="cols">
+                <p>More than 11,000 buildings stand where they really are, with their true footprint, height and age, taken from the Spanish land registry.</p>
+                <p>Roofs come from official aerial photography. Façade colours were read from some 2,380 land registry photos; windows and balconies are drawn to match each era.</p>
+                <p>The landmarks are modelled one by one, from the Fadrí bell tower to the Central Market. Shops keep their real type and place, with invented names, in Valencian as on the street.</p>
+            </div>
+        </section>
+
+        <section class="brief">
+            <h2>Your city, venue or brand could be next.</h2>
+            <p>The same approach works for a district, a campus, a mall or a festival site: on the web, on a big screen or as an installation people play together.</p>
+            <a class="mail" href="mailto:hello@allometrik.com?subject=A%20playable%20city">hello@allometrik.com</a>
+        </section>
+    </main>
+
+    <footer class="credits">
+        <h2>Data and credits</h2>
+        <p>Buildings: Dirección General del Catastro. Roofs: PNOA orthophoto, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> scne.es. Streets, trees and shops: <a href="https://overturemaps.org">Overture Maps</a> and © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Landmarks are simplified versions.</p>
+        <p>Models and textures: <a href="https://polyhaven.com">Poly Haven</a> (CC0). Pedestrians: Microsoft Rocketbox (MIT). Sports car: Car Concept, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0). Shoe: Shopify (CC BY 4.0). Sunglasses: Wayfair (CC BY 4.0). Some models have been simplified. Engine: three.js (MIT).</p>
+        <p>Original music made with recorded instruments: Virtuosity Drums, Karoryfer Meatbass and Shinyguitar, FreePats and VSCO 2 CE (CC0); jRhodes3d by Jeff Learman (CC BY 4.0).</p>
+        <p class="end"><a href="../">HIATO</a>, part of <a href="https://allometrik.com">Allometrik</a></p>
+    </footer>
+
+    <script>
+        // No autoplay for people who ask for less motion
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const clip = document.getElementById('clip');
+            clip.removeAttribute('autoplay');
+            clip.pause();
+            clip.controls = true;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castelló, una ciudad para jugar. HIATO</title>
+    <meta name="description" content="Hemos reconstruido Castelló de la Plana con datos abiertos, más de 11.000 edificios reales, y la hemos convertido en un juego para el navegador.">
+    <link rel="canonical" href="https://hia.to/es/castello/">
+    <link rel="alternate" hreflang="en" href="https://hia.to/castello/">
+    <link rel="alternate" hreflang="es" href="https://hia.to/es/castello/">
+    <link rel="alternate" hreflang="x-default" href="https://hia.to/castello/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hia.to/es/castello/">
+    <meta property="og:title" content="Castelló, una ciudad para jugar">
+    <meta property="og:description" content="Haz rodar una naranja por una ciudad real hasta tragarte la concatedral.">
+    <meta property="og:image" content="https://hia.to/castello/media/castello-wide.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../castello/castello.css">
+</head>
+<body>
+    <header class="bar">
+        <a href="../" class="logo">HIATO</a>
+        <nav>
+            <a href="../#work" class="back">Trabajos</a>
+            <a href="../../castello/" hreflang="en" lang="en" class="back" aria-label="English">EN</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <video id="clip" poster="../../castello/media/castello-wide.jpg" autoplay muted loop playsinline aria-label="Una naranja gigante rueda por Castelló, arranca el Fadrí y la concatedral y se los lleva puestos">
+                <source src="../../castello/media/castello-wide.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section class="intro">
+            <div>
+                <h1>Una ciudad real, convertida en patio de juegos.</h1>
+                <p class="lead">Empiezas con una naranja de seis centímetros en la Plaza Mayor. Pega todo lo que sea más pequeño que tú. Acabas con la concatedral a cuestas.</p>
+            </div>
+            <div class="go">
+                <a class="play" href="../../castello/play/?lang=es">Jugar a Castelló</a>
+                <p class="note">Funciona en el navegador, en ordenador y móvil. Pesa unos 30 MB, mejor con wifi.</p>
+            </div>
+        </section>
+
+        <section class="facts">
+            <h2>Castelló de la Plana, edificio a edificio</h2>
+            <div class="cols">
+                <p>Más de 11.000 edificios están donde están de verdad, con su planta, su altura y su año, sacados del Catastro.</p>
+                <p>Los tejados son los de la foto aérea oficial. Los colores de fachada salen de unas 2.380 fotos del Catastro; ventanas y balcones se dibujan según la época.</p>
+                <p>Los edificios emblemáticos están modelados uno a uno, del Fadrí al Mercado Central. Los comercios respetan su tipo y su sitio, con rótulos inventados.</p>
+            </div>
+        </section>
+
+        <section class="brief">
+            <h2>La siguiente puede ser tu ciudad, tu espacio o tu marca.</h2>
+            <p>Lo mismo se puede hacer con un barrio, un campus, un centro comercial o un festival: en la web, en pantalla grande o como instalación para jugar en grupo.</p>
+            <a class="mail" href="mailto:hello@allometrik.com?subject=Una%20ciudad%20para%20jugar">hello@allometrik.com</a>
+        </section>
+    </main>
+
+    <footer class="credits">
+        <h2>Datos y créditos</h2>
+        <p>Edificios: Dirección General del Catastro. Tejados: ortofoto PNOA, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> scne.es. Calles, árboles y comercios: <a href="https://overturemaps.org">Overture Maps</a> y © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a> (ODbL). Los edificios emblemáticos son versiones simplificadas.</p>
+        <p>Modelos y texturas: <a href="https://polyhaven.com">Poly Haven</a> (CC0). Peatones: Microsoft Rocketbox (MIT). Coche deportivo: Car Concept, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0). Zapatilla: Shopify (CC BY 4.0). Gafas de sol: Wayfair (CC BY 4.0). Algunos modelos se han simplificado. Motor: three.js (MIT).</p>
+        <p>Música original hecha con instrumentos grabados: Virtuosity Drums, Karoryfer Meatbass and Shinyguitar, FreePats y VSCO 2 CE (CC0); jRhodes3d de Jeff Learman (CC BY 4.0).</p>
+        <p class="end"><a href="../">HIATO</a>, parte de <a href="https://allometrik.com">Allometrik</a></p>
+    </footer>
+
+    <script>
+        // No autoplay for people who ask for less motion
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const clip = document.getElementById('clip');
+            clip.removeAttribute('autoplay');
+            clip.pause();
+            clip.controls = true;
+        }
+    </script>
+</body>
+</html>

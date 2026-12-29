@@ -1,0 +1,57 @@
+/* Castelló project page: daylight palette taken from the game */
+:root {
+    --paper: #fffdf7;
+    --ink: #14285a;
+    --ink-soft: #46557e;
+    --orange: #ff7d0a;
+    --line: #dfe2ea;
+    --display: 'Syne', sans-serif;
+    --body: 'Outfit', sans-serif;
+    --pad: clamp(1.25rem, 4vw, 4rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 300 1.125rem/1.6 var(--body); background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+h1, h2 { font-family: var(--display); line-height: 1.08; text-wrap: balance; }
+
+.bar { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem var(--pad); }
+.bar a { text-decoration: none; }
+.logo { font: 700 1.25rem var(--display); letter-spacing: .2em; }
+.bar nav { display: flex; gap: 1.75rem; }
+.back { font-weight: 400; padding: .5rem 0; }
+.back:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+.hero video { display: block; width: 100%; height: min(72vh, 56.25vw); object-fit: cover; background: #5f7fc0; }
+@media (max-aspect-ratio: 4/5) { .hero video { height: 62vh; object-position: 50% 45%; } }
+
+.intro { display: grid; gap: 2rem; padding: clamp(2rem, 5vw, 4.5rem) var(--pad); }
+.intro h1 { font-size: clamp(2.25rem, 5.6vw, 4.75rem); font-weight: 800; max-width: 14ch; }
+.lead { margin-top: 1.25rem; max-width: 34rem; font-size: clamp(1.125rem, 1.6vw, 1.375rem); color: var(--ink-soft); }
+.go { align-self: end; }
+.play { display: inline-block; padding: 1.1rem 2.4rem; border-radius: 14px; background: var(--orange); color: var(--ink); font: 700 1.375rem var(--display); text-decoration: none; box-shadow: 0 6px 0 #c95c00; transition: transform .12s, box-shadow .12s; }
+.play:hover { transform: translateY(2px); box-shadow: 0 4px 0 #c95c00; }
+.play:active { transform: translateY(6px); box-shadow: 0 0 0 #c95c00; }
+.note { margin-top: 1.4rem; max-width: 22rem; font-size: 1rem; color: var(--ink-soft); }
+
+.facts { padding: clamp(2rem, 5vw, 4rem) var(--pad); border-top: 1px solid var(--line); }
+.facts h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); max-width: 22ch; }
+.cols { display: grid; gap: 1.5rem clamp(2rem, 4vw, 4rem); margin-top: 2rem; }
+.cols p { max-width: 38ch; }
+
+.brief { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #ffe3c4; }
+.brief h2 { font-size: clamp(1.875rem, 4.4vw, 3.5rem); max-width: 18ch; }
+.brief p { margin: 1.25rem 0 2rem; max-width: 38rem; }
+.mail { font: 600 clamp(1.25rem, 2.4vw, 1.75rem) var(--display); text-underline-offset: .25em; text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+
+.credits { padding: 3rem var(--pad); font-size: .9375rem; color: var(--ink-soft); }
+.credits h2 { font-size: 1.0625rem; color: var(--ink); margin-bottom: .75rem; }
+.credits p { max-width: 75ch; margin-bottom: .75rem; }
+.credits .end { margin-top: 2rem; }
+
+@media (min-width: 860px) {
+    .intro { grid-template-columns: 1.7fr 1fr; }
+    .cols { grid-template-columns: repeat(3, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .play { transition: none; } }
